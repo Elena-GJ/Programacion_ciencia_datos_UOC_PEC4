@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module exercises.ex5</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="exercises.html" class="white">exercises</a>.ex5</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:c%3A%5Cusers%5Cgarji%5Conedrive%5Cprem%C3%A1ster%20ds%20uoc%5Cprogramaci%C3%B3n%20para%20la%20ciencia%20de%20datos%5Cpec4%5Csrc%5Cexercises%5Cex5.py">c:\users\garji\onedrive\premáster ds uoc\programación para la ciencia de datos\pec4\src\exercises\ex5.py</a></td></tr></table>
+    <p><span class="code">Ejercicio&nbsp;5&nbsp;-&nbsp;Se&nbsp;crean&nbsp;columnas&nbsp;para&nbsp;calcular&nbsp;el&nbsp;número&nbsp;de&nbsp;puntos&nbsp;<br>
+para&nbsp;los&nbsp;equipos&nbsp;locales&nbsp;y&nbsp;visitantes&nbsp;en&nbsp;cada&nbsp;partido,&nbsp;luego&nbsp;otra<br>
+función&nbsp;calcula&nbsp;el&nbsp;número&nbsp;de&nbsp;puntos&nbsp;totales&nbsp;obtenidos&nbsp;por&nbsp;cada&nbsp;<br>
+equipo&nbsp;a&nbsp;lo&nbsp;largo&nbsp;de&nbsp;todas&nbsp;las&nbsp;temporadas,&nbsp;y&nbsp;finalmente&nbsp;otra<br>
+función&nbsp;calcula&nbsp;el&nbsp;equipo&nbsp;que&nbsp;más&nbsp;puntos&nbsp;ha&nbsp;generado&nbsp;en&nbsp;todas&nbsp;las<br>
+temporadas.<br>
+&nbsp;<br>
+Autor:&nbsp;Elena&nbsp;Garrido&nbsp;Jiménez</span></p>
+<p>
+<table class="section">
+<tr class="decor pkg-content-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Modules</strong></td></tr>
+    
+<tr><td class="decor pkg-content-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><table><tr><td class="multicolumn"><a href="pandas.html">pandas</a><br>
+</td><td class="multicolumn"></td><td class="multicolumn"></td><td class="multicolumn"></td></tr></table></td></tr></table><p>
+<table class="section">
+<tr class="decor functions-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Functions</strong></td></tr>
+    
+<tr><td class="decor functions-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt><a name="-add_points"><strong>add_points</strong></a>(data)</dt><dd><span class="code">Esta&nbsp;función&nbsp;añade&nbsp;dos&nbsp;nuevas&nbsp;columnas&nbsp;al&nbsp;dataframe,&nbsp;que&nbsp;calcula<br>
+los&nbsp;puntos&nbsp;obtenidos&nbsp;por&nbsp;los&nbsp;equipos&nbsp;locales&nbsp;y&nbsp;visitantes.&nbsp;La&nbsp;regla<br>
+es&nbsp;sencilla:&nbsp;si&nbsp;gana,&nbsp;se&nbsp;otorgan&nbsp;3&nbsp;puntos,&nbsp;si&nbsp;pierden&nbsp;0&nbsp;puntos,&nbsp;y<br>
+1&nbsp;punto&nbsp;si&nbsp;empatan.<br>
+Luego,&nbsp;se&nbsp;devuelve&nbsp;el&nbsp;dataframe&nbsp;con&nbsp;estas&nbsp;dos&nbsp;columnas&nbsp;añadidas.</span></dd></dl>
+ <dl><dt><a name="-alltime_winner"><strong>alltime_winner</strong></a>(df_total_points)</dt><dd><span class="code">Devuelve&nbsp;el&nbsp;equipo&nbsp;que&nbsp;más&nbsp;puntos&nbsp;ha&nbsp;obtenido&nbsp;en&nbsp;todas&nbsp;las<br>
+temporadas&nbsp;registradas.</span></dd></dl>
+ <dl><dt><a name="-fun_total_points"><strong>fun_total_points</strong></a>(data)</dt><dd><span class="code">Función&nbsp;que&nbsp;calcula&nbsp;el&nbsp;total&nbsp;de&nbsp;puntos&nbsp;obtenidos&nbsp;por&nbsp;cada&nbsp;equipo<br>
+en&nbsp;todas&nbsp;las&nbsp;temporadas,&nbsp;contando&nbsp;los&nbsp;puntos&nbsp;obtenidos&nbsp;como&nbsp;equipo<br>
+local&nbsp;y&nbsp;visitante.&nbsp;Devuelve&nbsp;un&nbsp;dataframe&nbsp;y&nbsp;una&nbsp;serie&nbsp;con&nbsp;estos<br>
+puntos.</span></dd></dl>
+</td></tr></table>
+</body></html>
